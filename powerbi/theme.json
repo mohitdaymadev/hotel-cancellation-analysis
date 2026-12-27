@@ -1,0 +1,13 @@
+{
+  "name": "Hotel Booking Cancellation Analysis",
+  "dataColors": [
+    "#457b6d",
+    "#c8553d",
+    "#2b2d42",
+    "#e3a43b",
+    "#8d99ae"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2b2d42",
+  "tableAccent": "#2b2d42"
+}

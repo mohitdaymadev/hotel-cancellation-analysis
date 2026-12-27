@@ -1,0 +1,7 @@
+Total Bookings = COUNT ( fact_bookings[is_canceled] )
+Cancellations = SUM ( fact_bookings[is_canceled] )
+Cancellation rate % = DIVIDE ( [Cancellations], [Total Bookings] )
+Overall Rate % = CALCULATE ( [Cancellation rate %], ALL ( fact_bookings ) )
+Gap vs Overall = [Cancellation rate %] - CALCULATE ( [Cancellation rate %], ALLSELECTED () )
+Booked Value = SUM ( fact_bookings[booking_value] )
+Cancelled Value = CALCULATE ( [Booked Value], fact_bookings[is_canceled] = 1 )
